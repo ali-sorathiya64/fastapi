@@ -1,7 +1,7 @@
 services:
   backend:
     build: ./backend
-    container_name: task-backend
+    container_name: task_backend
     ports:
       - "8000:8000"
     env_file:
