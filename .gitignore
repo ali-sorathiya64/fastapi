@@ -9,10 +9,6 @@
 # Environment
 **/.env
 
-# Node
-**/node_modules/
-**/.next/
-**/dist/
 
 # IDE & OS
 .vscode/
